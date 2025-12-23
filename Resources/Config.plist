@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>BaseURL</key>
+    <string>https://api.example.com</string>
+    <key>APITimeout</key>
+    <real>30.0</real>
+    <key>MaxRetries</key>
+    <integer>3</integer>
+    <key>EnableAnalytics</key>
+    <true/>
+    <key>EnableCrashReporting</key>
+    <true/>
+    <key>EnablePushNotifications</key>
+    <true/>
+    <key>DatabaseName</key>
+    <string>AppDatabase</string>
+    <key>CacheSizeLimit</key>
+    <integer>52428800</integer>
+    <key>LogLevel</key>
+    <string>info</string>
+    <key>Environment</key>
+    <string>development</string>
+</dict>
+</plist>
